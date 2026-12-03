@@ -42,7 +42,7 @@ Using Python, I analyzed the data to find useful business insights and develop m
  -Merged datasets to connect sales with store, customer , and product information.
    
  - ## Analysis Questions
- - 
+   
   ### Question 1 : Territory Overview
   
   Identified the stores, store IDs, locations , and territory managers in Massachusetts and Connecticut.
