@@ -122,14 +122,6 @@ Using Python, I analyzed the data to find useful business insights and develop m
   4.Study the successful performance of the Worcester store and identify strategies that could benefit other locations.
   
   5.Encourage repeat purchases through customer loyalty rewards and special promotions.
-
-  ## Visualizations
-  
-  This project includes Matplotlib visualizations to help communicate the findings.
-  
-  -**Line Chart:** Comapres montly revenue between Massachusetts and Connecticut.
-  
-  -**Bar Chart:** Displays the top 10 stores by total revenue.
   
   ## Conclusion 
   
@@ -140,6 +132,14 @@ Using Python, I analyzed the data to find useful business insights and develop m
   The results showed that Massachusetts generated higher sales than Connecticut, Technology and Accessories produced the highest revenue in both states, and Worcester was the top-performing store.
   
   Overall, this analysis demonstrates how data can be used to identify business opportunities and support marketing decisions.
+
+  ## Visualizations
+  
+  This project includes Matplotlib visualizations to help communicate the findings.
+  
+  -**Line Chart:** Comapres montly revenue between Massachusetts and Connecticut.
+  
+  -**Bar Chart:** Displays the top 10 stores by total revenue.
 
   ## Project Files
 
