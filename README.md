@@ -155,6 +155,7 @@ Using Python, I analyzed the data to find useful business insights and develop m
    **Customer_list.csv** - Contains customer and loyalty program information.
      
   ## Video Presentation
+  [Watch My Capstone 2 Presentation]( https://1drv.ms/v/c/9f62cb70a2bed663/IQCH371rw5ZTT4N9ZxZJcMefAf40kqhpeBRcPplQ4z739Zs?e=AlTQbq)
   
   
   
