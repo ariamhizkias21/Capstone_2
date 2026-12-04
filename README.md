@@ -14,6 +14,7 @@ The purpose of this project is to identify sales trends, compare territory perfo
 Using Python, I analyzed the data to find useful business insights and develop marketing recommendations for the next quarter.
 
 ## Tools Used 
+-Python
 
 -Jupyter Notebook
 
